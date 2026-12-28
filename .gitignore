@@ -1,6 +1,6 @@
+*.dll
+*.pdb
 *.o
 *.obj
-*.exe
-build/
 *.log
-.vs/
+cmake-build-*/

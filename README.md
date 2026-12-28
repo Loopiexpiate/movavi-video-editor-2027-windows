@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Movavi Video Editor 2027 logo" width="96"></p>
 <h1 align="center">Movavi Video Editor 2027</h1>
 <p align="center">Timeline video editor for Windows with AI motion tracking, automatic captions, silence removal and 10,000+ effects, exported up to 4K</p>
+<p align="center"><b>Movavi Video Editor 2027 27.6.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
