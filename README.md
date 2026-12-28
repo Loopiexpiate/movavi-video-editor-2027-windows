@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Movavi Video Editor 2027 logo" width="96"></p>
 <h1 align="center">Movavi Video Editor 2027</h1>
 <p align="center">Timeline video editor for Windows with AI motion tracking, automatic captions, silence removal and 10,000+ effects, exported up to 4K</p>
-<p align="center"><b>Movavi Video Editor 2027 27.6.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Movavi Video Editor 2027 27.6.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-27.6.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,35 +22,35 @@ Movavi sells licence keys with a free trial, so you can test the editor before p
 
 ## Screenshots
 
-![Movavi Video Editor 2027 timeline with a clip, text overlay and motion tracking on the preview](screenshots/movavi_video_editor_2027_timeline.png)
+![Movavi Video Editor 2027 timeline with a clip, text overlay and motion tracking on the preview](screenshots/movavi-video-editor-2027-2.png)
 
-![Movavi Video Editor 2027 slow motion speed settings on a clip in the preview](screenshots/movavi_video_editor_2027_slow_motion.png)
+![Movavi Video Editor 2027 slow motion speed settings on a clip in the preview](screenshots/movavi-video-editor-2027-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Multi-track timeline:** Video, audio, overlay and text tracks can be trimmed, split, grouped and moved independently, with keyframe control on position, scale and effects.
-
 - **AI motion tracking:** Mark an object in the preview and the tracker follows it through the clip, so titles, arrows or stickers stay attached as it moves.
-
 - **Auto captions and speech to text:** The editor transcribes narration into subtitles that appear as an editable text track, with timing that you can correct by hand.
-
 - **Silence removal and beat detection:** Silence removal cuts pauses out of a recording, while smart beat detection drops markers on the soundtrack to line edits up with the music.
-
 - **AI noise removal:** Audio recorded on a phone or a noisy room can be cleaned in one pass, with the amount of processing adjustable per clip.
-
 - **Video upscaling up to 8x:** Low resolution footage can be enlarged with the AI upscaler, while ordinary projects still export directly at 4K.
-
 - **Effects, transitions and titles:** The bundled library holds over 10,000 effects and filters and around 1,500 music tracks, plus animated text presets and titles.
-
 - **Slow motion:** Clips can be slowed with speed controls or curved speed ramps, and audio can be kept in sync while the speed changes.
-
 - **Export presets:** Renders target YouTube, social formats and common devices, with a choice of codec, resolution, bitrate and frame rate, plus audio-only export.
 
-## How it works
+## What's new in 27.6.1
+
+- **Multi-track timeline**
+- **AI motion tracking**
+- **Auto captions and speech to text**
+- **Silence removal and beat detection**
+
+## How to install
 
 1. Press the download button on this page and save the Movavi Video Editor 2027 installer for Windows from the landing page.
 2. Run the setup, finish the wizard and start the free trial; media files are not needed during installation.
@@ -119,6 +121,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: movavi video editor 2027 · movavi video editor 2027 free download · movavi video editor 2027 full version · movavi video editor 2027 offline installer · movavi video editor 2027 windows 11 · movavi video editor 2027 windows 10 · movavi video editor 2027 setup · movavi video editor 2027 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
