@@ -32,7 +32,6 @@ Movavi sells licence keys with a free trial, so you can test the editor before p
 
 ## Features
 
-
 - **Multi-track timeline:** Video, audio, overlay and text tracks can be trimmed, split, grouped and moved independently, with keyframe control on position, scale and effects.
 - **AI motion tracking:** Mark an object in the preview and the tracker follows it through the clip, so titles, arrows or stickers stay attached as it moves.
 - **Auto captions and speech to text:** The editor transcribes narration into subtitles that appear as an editable text track, with timing that you can correct by hand.
@@ -121,9 +120,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: movavi video editor 2027 · movavi video editor 2027 free download · movavi video editor 2027 full version · movavi video editor 2027 offline installer · movavi video editor 2027 windows 11 · movavi video editor 2027 windows 10 · movavi video editor 2027 setup · movavi video editor 2027 x64*
 
 ## Credits
 
