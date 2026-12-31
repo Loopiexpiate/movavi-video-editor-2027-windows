@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Movavi Video Editor 2027 is the current Windows release of Movavi's consumer video editor, and the vendor lists build 27.6.1 as the version on sale with an update dated 22 December 2026. It installs as a normal desktop application and works on a single multi-track timeline: video and audio clips on top, a preview monitor beside them, and the effects, transitions and titles library on the left.
@@ -27,7 +27,7 @@ Movavi sells licence keys with a free trial, so you can test the editor before p
 ![Movavi Video Editor 2027 slow motion speed settings on a clip in the preview](screenshots/movavi-video-editor-2027-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -118,7 +118,7 @@ Use the download button on this page. It opens the Movavi Video Editor 2027 guid
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_movavi-video-editor-2027"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
